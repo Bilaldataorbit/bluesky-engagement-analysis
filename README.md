@@ -2,7 +2,7 @@
 
 A Python project that collects public posts from Bluesky's open API and asks one question: **which kinds of posts get more likes, and how much of that can format, timing and wording explain?**
 
-**Live dashboard:** _(link added after deployment)_
+**Live dashboard:** https://bluesky-engagement-analysis-9qthazptbgrig5zpvmfr55.streamlit.app/
 
 ## Why Bluesky
 
