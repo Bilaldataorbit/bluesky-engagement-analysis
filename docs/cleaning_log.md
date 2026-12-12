@@ -14,3 +14,4 @@ Every change made to the raw Bluesky data, in order.
 | media type | 0 | media types we do not know are labelled 'Other' |
 | too new | 947 | flagged eligible = False (younger than 2 days) |
 | small accounts | 2 | accounts with fewer than 20 usable posts are left out of comparisons: kaggle.com, anthropic.com |
+| accounts tried | 28 | 17 analysed; 9 not found on Bluesky; 2 too few usable posts (under 20) |

@@ -1,13 +1,13 @@
-feature,has_feature,n,median,low,high
-Question mark,yes,386,0.87,0.75,0.92
-Question mark,no,6758,1.0,1.0,1.03
-Exclamation mark,yes,260,0.92,0.88,1.0
-Exclamation mark,no,6884,1.0,1.0,1.02
-Contains a number,yes,3899,1.0,0.96,1.0
-Contains a number,no,3245,1.03,1.0,1.07
-Mentions someone (@),yes,233,1.05,0.95,1.25
-Mentions someone (@),no,6911,1.0,1.0,1.0
-Hashtag,yes,181,1.0,0.92,1.2
-Hashtag,no,6963,1.0,1.0,1.0
-Emoji,yes,269,1.0,0.92,1.08
-Emoji,no,6875,1.0,1.0,1.01
+feature,has_feature,n,accounts,median,low,high
+Question mark,yes,386,15,0.87,0.75,1.0
+Question mark,no,6758,17,1.0,1.0,1.02
+Exclamation mark,yes,260,11,0.92,0.88,1.18
+Exclamation mark,no,6884,17,1.0,1.0,1.0
+Contains a number,yes,3899,16,1.0,0.95,1.02
+Contains a number,no,3245,16,1.03,0.96,1.11
+Mentions someone (@),yes,233,8,1.05,1.0,1.3
+Mentions someone (@),no,6911,17,1.0,1.0,1.0
+Hashtag,yes,181,5,1.0,0.92,1.4
+Hashtag,no,6963,17,1.0,1.0,1.0
+Emoji,yes,269,9,1.0,0.86,1.25
+Emoji,no,6875,17,1.0,1.0,1.0

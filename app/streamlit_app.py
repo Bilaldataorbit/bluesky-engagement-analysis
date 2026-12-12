@@ -81,10 +81,10 @@ with tab1:
     st.dataframe(category.round(2), hide_index=True, width="stretch")
 
 with tab2:
-    st.subheader("Video and image posts do a little better than plain link posts")
+    st.subheader("Video and image posts may do a little better than plain link posts")
     st.plotly_chart(interval_bar(media, "media_group", "Median likes relative to the account's usual post, by format"),
                     width="stretch")
-    st.caption("Bars show the median, whiskers the bootstrap 95% interval. Groups under 30 posts are hidden.")
+    st.caption("Bars show the median, whiskers the cluster-bootstrap 95% interval (whole accounts are redrawn, because posts of one account are related). Groups under 30 posts or from fewer than 5 accounts are hidden. The lower ends reach 1.0, so the evidence is weak to moderate.")
     st.markdown("**Same-account check:** in how many accounts does a format beat that account's own link posts?")
     s = (within.groupby("format").agg(accounts_compared=("handle", "nunique"), accounts_format_higher=("format_higher", "sum"))
          .reset_index())
@@ -115,7 +115,7 @@ with tab5:
     fig.add_hline(y=1, line_dash="dash", line_color="black")
     fig.update_layout(height=380, margin=dict(t=60))
     st.plotly_chart(fig, width="stretch")
-    st.caption("Image and video stay above link posts at every cut-off, so the result does not depend on my 2-day rule.")
+    st.caption("Image and video medians stay above link posts at every cut-off, so the result does not depend on my 2-day rule. The intervals touch 1.0, so the evidence stays weak to moderate.")
 
     c1, c2 = st.columns(2)
     with c1:
@@ -154,7 +154,7 @@ with tab5:
     m2.metric("AUC for unseen accounts", f"{auc['auc'].mean():.2f}")
     st.caption("The factors explain only about 3% of the differences between posts, and predict a top-25% post only slightly "
                "better than a coin flip (AUC 0.50). Format helps a little; the topic of the day, which is not measured, matters more. "
-               "The weekend effect may reflect quiet news days and should be read with care.")
+               "Intervals are cluster-robust but there are only 17 accounts, so they are approximate. The weekend effect may reflect quiet news days and should be read with care.")
 
 with tab4:
     st.subheader("How the data were collected and cleaned")
@@ -163,10 +163,14 @@ with tab4:
 - Replies and reposts by others were skipped. Only posts written by the account itself are kept.
 - A post must be **at least 2 days old**, and an account needs **at least 20** such posts.
 - Most comparisons divide a post's likes by the median likes of the **same account**, so big and small accounts can share one chart.
-- Intervals are bootstrap 95% intervals (1,000 resamples). Groups under 30 posts are not interpreted.
+- Intervals are cluster-bootstrap 95% intervals (1,000 resamples of whole accounts, because posts of one account are related). Groups under 30 posts or from fewer than 5 accounts are not interpreted.
 """)
     st.markdown("**Cleaning log**")
     st.dataframe(log, hide_index=True, width="stretch")
+    status_file = TABLES / "01_accounts_status.csv"
+    if status_file.exists():
+        st.markdown("**Every account I tried, and what happened to it**")
+        st.dataframe(pd.read_csv(status_file), hide_index=True, width="stretch")
     st.markdown("**How far back each account reaches** (busy news accounts hit the 1,000-post cap within days):")
     st.dataframe(coverage.round(1), hide_index=True, width="stretch")
     st.subheader("Limits")

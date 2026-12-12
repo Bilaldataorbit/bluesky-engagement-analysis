@@ -1,0 +1,29 @@
+handle,category,result,followers,eligible_posts
+arstechnica.com,tech,analysed,189677.0,964
+bsky.app,platform,analysed,36116233.0,46
+flowingdata.com,data,analysed,7243.0,37
+github.com,tech,analysed,85316.0,94
+hadley.nz,data,analysed,15078.0,41
+jay.bsky.team,platform,analysed,595162.0,31
+mozilla.org,tech,analysed,8356.0,110
+npr.org,news,analysed,1023993.0,957
+nytimes.com,news,analysed,1363914.0,926
+posit.co,data,analysed,8396.0,99
+python.org,data,analysed,12292.0,109
+reuters.com,news,analysed,360522.0,530
+simonwillison.net,ai,analysed,53396.0,127
+techcrunch.com,tech,analysed,300942.0,954
+theguardian.com,news,analysed,804661.0,823
+theverge.com,tech,analysed,395493.0,939
+wired.com,tech,analysed,501897.0,972
+bbc.com,news,not found on Bluesky,,0
+dawn.com,news,not found on Bluesky,,0
+geo.tv,news,not found on Bluesky,,0
+huggingface.co,ai,not found on Bluesky,,0
+openai.com,ai,not found on Bluesky,,0
+propakistani.pk,tech,not found on Bluesky,,0
+streamlit.io,data,not found on Bluesky,,0
+tidyverse.org,data,not found on Bluesky,,0
+tribune.com.pk,news,not found on Bluesky,,0
+anthropic.com,ai,too few usable posts (under 20),17451.0,0
+kaggle.com,data,too few usable posts (under 20),819.0,4
