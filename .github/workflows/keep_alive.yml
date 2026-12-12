@@ -1,0 +1,44 @@
+name: Keep dashboard awake
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"   # every 4 hours (GitHub may run it a few minutes late)
+  workflow_dispatch:         # lets you start it by hand from the Actions tab
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install a headless browser
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Open the dashboard like a visitor
+        env:
+          APP_URL: https://bluesky-engagement-analysis-9qthazptbgrig5zpvmfr55.streamlit.app/
+        run: |
+          python - <<'PY'
+          import os
+          from playwright.sync_api import sync_playwright
+
+          url = os.environ["APP_URL"]
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page()
+              page.goto(url, timeout=120000)
+              page.wait_for_timeout(15000)
+              button = page.get_by_role("button", name="Yes, get this app back up!")
+              if button.count() > 0:
+                  button.first.click()
+                  page.wait_for_timeout(60000)
+                  print("The app was asleep: wake-up button clicked.")
+              else:
+                  print("The app was already awake.")
+              browser.close()
+          PY

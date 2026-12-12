@@ -1,0 +1,18 @@
+,coef_pct,low_pct,high_pct,p
+format: Image,31.42,18.13,46.2,0.0
+format: Video,55.04,33.49,80.07,0.0
+format: Quote post,7.55,-13.04,33.02,0.5
+format: Text only,23.42,-5.52,61.22,0.12
+hour block (UTC) 04-07,-6.97,-16.19,3.26,0.17
+hour block (UTC) 08-11,-17.83,-24.67,-10.37,0.0
+hour block (UTC) 12-15,-20.64,-26.75,-14.03,0.0
+hour block (UTC) 16-19,-23.8,-29.5,-17.64,0.0
+hour block (UTC) 20-23,-4.14,-11.46,3.79,0.3
+log_text_len,3.97,1.58,6.41,0.0
+has_question,-20.17,-26.76,-12.99,0.0
+has_exclaim,-7.61,-19.21,5.66,0.25
+has_number,-10.68,-15.11,-6.01,0.0
+has_mention,10.2,-1.22,22.94,0.08
+has_hashtag,15.91,-5.68,42.45,0.16
+has_emoji,-6.93,-21.53,10.38,0.41
+weekend,24.18,18.63,29.98,0.0

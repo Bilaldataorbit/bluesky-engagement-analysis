@@ -1,0 +1,7 @@
+age_group,median,size
+< 6 hours,1.12,69
+6-12 hours,1.0,103
+12-24 hours,0.75,187
+1-2 days,1.12,362
+2-5 days,1.0,896
+5-10 days,0.89,577

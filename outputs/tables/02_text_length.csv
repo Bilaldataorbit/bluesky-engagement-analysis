@@ -1,0 +1,5 @@
+text_len_group,n,median,low,high
+1-79 characters,1341,1.0,0.9,1.0
+160+ characters,2946,1.06,1.02,1.09
+80-159 characters,2857,0.96,0.93,1.0
+No text,615,0.98,0.91,1.07

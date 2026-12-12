@@ -1,0 +1,11 @@
+finding
+"Posts analysed: 7,759 from 17 accounts (posts at least 2 days old)."
+Followers vs median likes across accounts: Spearman 0.68 (n = 17 accounts).
+"Highest reaction for its size: hadley.nz (2.7 likes per 1,000 followers); lowest: reuters.com (0.0)."
+"Format with the highest median likes relative to the account's usual: Video (1.27x, interval 1.05 to 1.58, n=197); lowest: Quote post (0.95x, interval 0.81 to 1.14, n=73)."
+"Within the same account, Image posts beat link posts in 8 of 9 accounts compared."
+"Within the same account, Quote post posts beat link posts in 1 of 1 accounts compared."
+"Within the same account, Text only posts beat link posts in 1 of 1 accounts compared."
+"Within the same account, Video posts beat link posts in 4 of 5 accounts compared."
+Text length vs likes_vs_usual: Spearman 0.06.
+Categories: data (4 accounts with enough posts) and ai (1 account) are small groups; news and tech outlets dominate the posts.

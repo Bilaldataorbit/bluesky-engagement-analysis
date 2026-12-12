@@ -1,0 +1,4 @@
+model,r_squared
+Account only,0.005
+Account + our factors,0.04
+Our factors only (no account),0.028

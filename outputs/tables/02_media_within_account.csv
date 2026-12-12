@@ -1,0 +1,17 @@
+handle,format,n_format,n_link,median_format,median_link,format_higher
+flowingdata.com,Image,10,17,10.0,8.0,True
+github.com,Image,19,30,19.0,16.5,True
+github.com,Video,39,30,21.0,16.5,True
+mozilla.org,Image,50,51,12.5,11.0,True
+nytimes.com,Image,191,663,68.0,51.0,True
+nytimes.com,Video,72,663,66.5,51.0,True
+posit.co,Image,42,31,4.0,7.0,False
+posit.co,Video,23,31,4.0,7.0,False
+python.org,Image,24,80,9.5,7.0,True
+reuters.com,Video,12,513,37.5,8.0,True
+simonwillison.net,Image,30,62,104.0,69.5,True
+simonwillison.net,Quote post,11,62,92.0,69.5,True
+simonwillison.net,Text only,15,62,85.0,69.5,True
+theverge.com,Image,19,903,28.0,19.0,True
+theverge.com,Video,14,903,58.0,19.0,True
+wired.com,Image,20,937,88.0,75.0,True

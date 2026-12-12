@@ -1,0 +1,5 @@
+finding
+"Model on 7,759 posts, with one dummy per account."
+Factors whose interval excludes zero: format: Video (+55%); format: Image (+31%); weekend (+24%); log_text_len (+4%); has_number (-11%); hour block (UTC) 08-11 (-18%); has_question (-20%); hour block (UTC) 12-15 (-21%); hour block (UTC) 16-19 (-24%).
+"R-squared: account only 0.00, account + factors 0.04, factors only 0.03."
+Predicting a top-25% post for an unseen account: mean AUC 0.56 (0.50 is a coin flip).
